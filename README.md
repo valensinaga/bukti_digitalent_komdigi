@@ -20,9 +20,9 @@
 
 ## Daftar Bukti
 
-- `sertifikat-1-fundamental-web-developer.pdf`
-- `sertifikat-2-intermediate-web-developer.pdf`
-- `dashboard-progres.webp` (progres pelatihan 100% dan status Lulus di dashboard Digitalent)
+- `Sertifikat 1_VALEN SARI SINAGA_Fundamental of Assistant Web Developer - DEX - Universitas Jember.pdf`
+- `Sertifikat 2_VALEN SARI SINAGA_Intermediate Assistant Web Developer - DEX - Universitas Jember.pdf`
+- `Digitalent_WEB_Bukti.webp` (progres pelatihan 100% dan status Lulus di dashboard Digitalent)
 
 ## Pembelajaran
 
